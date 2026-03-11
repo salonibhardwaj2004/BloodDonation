@@ -1,0 +1,66 @@
+User Registration
+
+For Donor:
+Name
+Blood group
+Phone number
+Location 
+Last donation date
+Medical eligibility questions
+Availability toggle 
+
+For Patient:
+Name
+Hospital name
+Blood group required
+Units required
+Urgency level
+Contact details
+
+Real-Time Blood Request System
+Nearby donors (within X km radius) get notification
+Filter by matching blood group
+Show urgency (Critical / Moderate / Scheduled)
+
+Smart Matching Algorithm
+Blood group compatibility
+Distance
+Eligibility (last donation > 3 months)
+
+Location-Based Search
+Google Maps API
+Radius-based filtering
+
+Donor sees:
+Nearest hospital
+Request location
+
+Requester sees:
+Nearby available donors
+
+Donation Cooldown Tracking
+Men → 3 months gap
+Women → 4 months gap
+Sends reminder when eligible again
+
+Emergency Push Notifications
+
+When request is posted:
+Only matching blood group gets alert
+Only within radius
+Only eligible donors
+
+Donor History Dashboard
+Total donations
+Lives impacted
+Certificates
+Next eligible date
+
+API
+User Registration	
+Donation History	
+Cooldown Tracking	
+Smart Matching	
+Location Search	
+Notifications	
+Dashboard

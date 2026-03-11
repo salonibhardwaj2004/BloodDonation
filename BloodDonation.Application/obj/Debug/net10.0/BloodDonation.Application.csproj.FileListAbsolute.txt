@@ -1,0 +1,15 @@
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.AssemblyInfoInputs.cache
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.AssemblyInfo.cs
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.csproj.CoreCompileInputs.cache
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\bin\Debug\net10.0\BloodDonation.Application.deps.json
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\bin\Debug\net10.0\BloodDonation.Application.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\bin\Debug\net10.0\BloodDonation.Application.pdb
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\bin\Debug\net10.0\BloodDonation.Domain.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\bin\Debug\net10.0\BloodDonation.Domain.pdb
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.csproj.AssemblyReference.cache
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDon.DE7DF12E.Up2Date
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\refint\BloodDonation.Application.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.pdb
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\ref\BloodDonation.Application.dll

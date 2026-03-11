@@ -1,0 +1,11 @@
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\BloodDonation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\BloodDonation.Domain.AssemblyInfoInputs.cache
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\BloodDonation.Domain.AssemblyInfo.cs
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\BloodDonation.Domain.csproj.CoreCompileInputs.cache
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\bin\Debug\net10.0\BloodDonation.Domain.deps.json
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\bin\Debug\net10.0\BloodDonation.Domain.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\bin\Debug\net10.0\BloodDonation.Domain.pdb
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\BloodDonation.Domain.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\refint\BloodDonation.Domain.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\BloodDonation.Domain.pdb
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Domain\obj\Debug\net10.0\ref\BloodDonation.Domain.dll
