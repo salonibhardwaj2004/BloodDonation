@@ -17,3 +17,4 @@ C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Infrastructure\obj\Debug\n
 C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Infrastructure\obj\Debug\net10.0\BloodDonation.Infrastructure.pdb
 C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Infrastructure\obj\Debug\net10.0\BloodDonation.Infrastructure.genruntimeconfig.cache
 C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Infrastructure\obj\Debug\net10.0\ref\BloodDonation.Infrastructure.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Infrastructure\obj\Debug\net10.0\BloodDonation.Infrastructure.sourcelink.json

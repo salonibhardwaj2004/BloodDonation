@@ -12,7 +12,6 @@ public class AppDbContext : DbContext
 
     public DbSet<User> Users { get; set; }
     public DbSet<Donor> Donors { get; set; }
-    public DbSet<Patient> Patients { get; set; }
     public DbSet<BloodRequest> BloodRequests { get; set; }
     public DbSet<Donation> Donations { get; set; }
     public DbSet<Notification> Notifications { get; set; }
@@ -23,21 +22,18 @@ public class AppDbContext : DbContext
 
         // One-to-one User ? Donor
         modelBuilder.Entity<Donor>()
-            .HasKey(d => d.UserId);
+        .HasKey(d => d.UserId);
 
         modelBuilder.Entity<Donor>()
             .HasOne(d => d.User)
-            .WithOne()
+            .WithOne(u => u.Donor)
             .HasForeignKey<Donor>(d => d.UserId);
 
-        // One-to-one User ? Patient
-        modelBuilder.Entity<Patient>()
-            .HasKey(p => p.UserId);
-
-        modelBuilder.Entity<Patient>()
-            .HasOne(p => p.User)
-            .WithOne()
-            .HasForeignKey<Patient>(p => p.UserId);
+        modelBuilder.Entity<BloodRequest>()
+            .HasOne(br => br.User)
+            .WithMany(u => u.BloodRequests)
+            .HasForeignKey(br => br.UserId)
+            .OnDelete(DeleteBehavior.NoAction);
 
         modelBuilder.Entity<Donation>()
             .HasOne(d => d.Donor)

@@ -13,3 +13,4 @@ C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net1
 C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\refint\BloodDonation.Application.dll
 C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.pdb
 C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\ref\BloodDonation.Application.dll
+C:\Users\aDMIN\Documents\Blood Donation\BloodDonation.Application\obj\Debug\net10.0\BloodDonation.Application.sourcelink.json

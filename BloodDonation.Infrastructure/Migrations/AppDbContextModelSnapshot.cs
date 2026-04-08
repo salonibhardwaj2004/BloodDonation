@@ -34,8 +34,9 @@ namespace BloodDonation.Infrastructure.Migrations
                     b.Property<DateTime>("CreatedAt")
                         .HasColumnType("datetime2");
 
-                    b.Property<bool>("IsCompleted")
-                        .HasColumnType("bit");
+                    b.Property<string>("HospitalName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<double>("Latitude")
                         .HasColumnType("float");
@@ -43,18 +44,21 @@ namespace BloodDonation.Infrastructure.Migrations
                     b.Property<double>("Longitude")
                         .HasColumnType("float");
 
-                    b.Property<Guid>("PatientId")
-                        .HasColumnType("uniqueidentifier");
+                    b.Property<DateTime>("RequiredDate")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("Status")
+                        .HasColumnType("int");
 
                     b.Property<int>("UnitsRequired")
                         .HasColumnType("int");
 
-                    b.Property<int>("UrgencyLevel")
-                        .HasColumnType("int");
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uniqueidentifier");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("PatientId");
+                    b.HasIndex("UserId");
 
                     b.ToTable("BloodRequests");
                 });
@@ -94,9 +98,6 @@ namespace BloodDonation.Infrastructure.Migrations
                     b.Property<int>("BloodGroup")
                         .HasColumnType("int");
 
-                    b.Property<int>("Gender")
-                        .HasColumnType("int");
-
                     b.Property<bool>("IsAvailable")
                         .HasColumnType("bit");
 
@@ -132,20 +133,6 @@ namespace BloodDonation.Infrastructure.Migrations
                     b.ToTable("Notifications");
                 });
 
-            modelBuilder.Entity("BloodDonation.Domain.Entities.Patient", b =>
-                {
-                    b.Property<Guid>("UserId")
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<string>("HospitalName")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("UserId");
-
-                    b.ToTable("Patients");
-                });
-
             modelBuilder.Entity("BloodDonation.Domain.Entities.User", b =>
                 {
                     b.Property<Guid>("Id")
@@ -173,9 +160,6 @@ namespace BloodDonation.Infrastructure.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<int>("Role")
-                        .HasColumnType("int");
-
                     b.HasKey("Id");
 
                     b.ToTable("Users");
@@ -183,13 +167,13 @@ namespace BloodDonation.Infrastructure.Migrations
 
             modelBuilder.Entity("BloodDonation.Domain.Entities.BloodRequest", b =>
                 {
-                    b.HasOne("BloodDonation.Domain.Entities.Patient", "Patient")
-                        .WithMany()
-                        .HasForeignKey("PatientId")
-                        .OnDelete(DeleteBehavior.Cascade)
+                    b.HasOne("BloodDonation.Domain.Entities.User", "User")
+                        .WithMany("BloodRequests")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.NoAction)
                         .IsRequired();
 
-                    b.Navigation("Patient");
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("BloodDonation.Domain.Entities.Donation", b =>
@@ -214,7 +198,7 @@ namespace BloodDonation.Infrastructure.Migrations
             modelBuilder.Entity("BloodDonation.Domain.Entities.Donor", b =>
                 {
                     b.HasOne("BloodDonation.Domain.Entities.User", "User")
-                        .WithOne()
+                        .WithOne("Donor")
                         .HasForeignKey("BloodDonation.Domain.Entities.Donor", "UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
@@ -222,15 +206,11 @@ namespace BloodDonation.Infrastructure.Migrations
                     b.Navigation("User");
                 });
 
-            modelBuilder.Entity("BloodDonation.Domain.Entities.Patient", b =>
+            modelBuilder.Entity("BloodDonation.Domain.Entities.User", b =>
                 {
-                    b.HasOne("BloodDonation.Domain.Entities.User", "User")
-                        .WithOne()
-                        .HasForeignKey("BloodDonation.Domain.Entities.Patient", "UserId")
-                        .OnDelete(DeleteBehavior.Cascade)
-                        .IsRequired();
+                    b.Navigation("BloodRequests");
 
-                    b.Navigation("User");
+                    b.Navigation("Donor");
                 });
 #pragma warning restore 612, 618
         }
